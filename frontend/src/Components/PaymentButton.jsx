@@ -19,7 +19,7 @@ const PaymentButton = () => {
     try {
       // Request backend to generate the hash value using axios
       const response = await axios.post(
-        "https://b5f5-212-104-231-7.ngrok-free.app/payment/start", // ngrok link
+        "https://61be-43-250-242-147.ngrok-free.app/payment/start", // ngrok link
         paymentDetails,
         {
           headers: {
@@ -38,7 +38,7 @@ const PaymentButton = () => {
           return_url: "http://localhost:3000/payment/success", // Replace with your return URL
           cancel_url: "http://localhost:3000/payment/cancel", // Replace with your cancel URL
           notify_url:
-            "https://b5f5-212-104-231-7.ngrok-free.app/payment/notify", // ngrok notify URL
+            "https://61be-43-250-242-147.ngrok-free.app/payment/notify", // ngrok notify URL
           order_id: paymentDetails.order_id,
           items: "Item Title",
           amount: paymentDetails.amount,

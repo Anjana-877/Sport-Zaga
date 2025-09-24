@@ -4,8 +4,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import axios from "axios";
 
 const Shipping = () => {
-  const forwardUrl =
-    "https://b99f-2402-4000-2150-34dd-b0c1-e955-fd5f-5dc5.ngrok-free.app";
+  const forwardUrl = "https://61be-43-250-242-147.ngrok-free.app";
   const location = useLocation();
   const navigate = useNavigate();
   const { customizedId, amount, itemTitle } = location.state || {}; // Get the customizedId, amount passed via state
